@@ -1,0 +1,37 @@
+html {
+  /* px means "pixels". The base font size is now 10 pixels high */
+  font-size: 10px;
+  /* Replace PLACEHOLDER with the font-family property value you got from Google Fonts */
+  font-family: "Cormorant Garamond", serif;
+}
+
+h1 {
+  font-size: 60px;
+  text-align: center;
+}
+
+p,
+li {
+  font-size: 20px;
+  line-height: 2;
+  letter-spacing: 1px;
+}
+
+html {
+  background-color: #a5c149;
+}
+
+body {
+    width: 600px;
+    margin: 0 auto;
+    background-color: #77931a;
+    padding: 0 20px 20px 20px;
+    border: 2px solid black;
+}
+
+
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+}
